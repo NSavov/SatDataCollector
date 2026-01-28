@@ -1,0 +1,7 @@
+.idea/
+bags/
+*.pyc
+*.npy
+*.mp4
+output/
+map_cache/

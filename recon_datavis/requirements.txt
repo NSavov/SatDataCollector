@@ -1,0 +1,15 @@
+h5py
+matplotlib
+numpy
+pandas
+pickleshare==0.7.5
+Pillow
+Pygments==2.9.0
+PyYAML
+requests==2.25.1
+utm==0.7.0
+tqdm
+pystac-client
+planetary-computer
+rasterio
+shapely
